@@ -1,0 +1,22 @@
+# Variables de entorno y secretos locales
+.env
+.env.*
+!.env.example
+
+# Binarios compilados y artefactos de Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/bin/
+/dist/
+coverage.out
+
+# Archivos de IDE / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
